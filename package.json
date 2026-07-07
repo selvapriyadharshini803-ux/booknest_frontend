@@ -1,0 +1,10 @@
+{
+  "name": "booknest-frontend",
+  "version": "1.0.0",
+  "description": "BookNest Library Management System — Frontend",
+  "private": true,
+  "scripts": {
+    "start": "npx -y serve -l 3000",
+    "dev": "npx -y serve -l 3000"
+  }
+}
